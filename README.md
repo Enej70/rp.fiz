@@ -51,4 +51,3 @@ Dokumentacija za Markdown na GitHubu <!-- https://docs.github.com/en/get-started
 
 
 5. [Urnik FMF](https://urnik.fmf.uni-lj.si/)
-3. domača naloga
