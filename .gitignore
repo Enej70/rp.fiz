@@ -19,6 +19,7 @@
 *.snm
 *.synctex.gz
 !slika.pdf
+*.png
 
 # MacOS
 __MACOSX
