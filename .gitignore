@@ -5,6 +5,10 @@
 *.aux
 *.bbl
 *.blg
+<<<<<<< HEAD
+*.bib
+*.toc
+=======
 *.fdb_latexmk
 *.toc
 *.fls
@@ -30,3 +34,4 @@ thumbs.db
 
 # Python
 __pycache__
+>>>>>>> 95de31268c91e447944f5d20aaa1c7beb4a1c29b
